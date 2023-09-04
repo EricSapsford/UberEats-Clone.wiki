@@ -44,9 +44,10 @@ store = {
         menuItems: [
           {
             menuItemData,
-          }
-       }
-    ]
+          },
+        ],
+      },
+    ],
   },
 }
 ```
