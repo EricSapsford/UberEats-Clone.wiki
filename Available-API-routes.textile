@@ -1,0 +1,38 @@
+AUTH ROUTES:
+GET api/auth = Get current user
+GET api/auth/wallet = Get current user's wallet amount
+PUT api/auth/wallet/update = Update current user's wallet amount
+GET api/auth/logout = Logout current user
+POST api/auth/signup = Signup new user
+GET api/auth/unauthorized = Returns unauthorized JSON when flask-login authentication fails
+
+MENU ITEM ROUTES:
+GET api/menu-items/:id = Get menu item by ID
+PUT api/menu-items/:id/update = Update menu item by ID
+DELETE api/menu-items/:id/delete = Delete menu item by ID
+
+ORDER ROUTES:
+GET api/orders/:id = Get all orders by user ID
+POST api/orders/new = Create new user order
+
+RESTAURANT ROUTES:
+GET api/restaurants = Get all restaurants
+GET api/restaurants/category/:category = Get all restaurants with at least one menu item
+GET api/restaurants/current = Get all restaurants owned by current user
+GET api/restaurants/:id = Get details of restaurant by ID
+GET api/restaurants/:id/menu = Get all menu items of restaurant by restaurant ID
+POST api/restaurants/:id/menu/new = Create new menu item for restaurant by restaurant ID
+GET api/restaurants/:id/reviews = Get all reviews for a restaurant by restaurant ID
+POST api/restaurants/new = Create a new restaurant
+PUT api/restaurants/:id/update = Update an existing restaurant
+POST api/restaurants/:id/reviews = Create a new review for a restaurant by restaurant ID
+DELETE api/restaurants/:id/delete = Delete a restaurant by ID
+
+REVIEW ROUTES:
+DELETE api/reviews/:id/delete = Delete a review by ID
+
+USER ROUTES: 
+GET api/users = Query all users and return them in a list of user dictionaries
+GET api/:id = Query for a user by id and returns that user in a dictionary
+
+
