@@ -3,7 +3,7 @@ store = {
   session: {
     user: {
       userData,
-    }
+    },
   },
   restaurant: {
     allRestaurants: {
@@ -17,10 +17,10 @@ store = {
     usersRestaurants: {
       [restaurantId]: {
         restaurantData,
-      }
+      },
     singleRestaurant: {
       restaurantData,
-    }
+    },
   menuItems: {
     allMenuItemsForRest: {
       [menuItemId]: {
