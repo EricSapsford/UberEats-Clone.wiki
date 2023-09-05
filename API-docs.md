@@ -204,7 +204,7 @@ user's information.
     ```json
     {
       "errors": [
-        "username : Username is already in use.",
+        "username : Username is already in use."
       ]
     }
     ```
