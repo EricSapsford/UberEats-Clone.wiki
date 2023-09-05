@@ -838,10 +838,10 @@ Creates and returns a review for a restaurant determined by id
   * Body:
 
     ```json
-  {
-    "message": "You must have ordered from a restaurant to create a review"
-  }
-  ```
+    {
+      "message": "You must have ordered from a restaurant to create a review"
+    }
+    ```
 
 * Error Response: Body validation error
   * Status Code: 404
