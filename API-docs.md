@@ -11,6 +11,7 @@ All endpoints that require a current user to be logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
     {
       "errors": ["Unauthorized"]
@@ -53,13 +54,13 @@ Authenticates current user and returns their information as a dictionary
     * Content-Type: application/json
   * Body:
 
-    ```json
-    {
-      "errors": [
-        "Unauthorized"
-      ]
-    }
-    ```
+  ```json
+  {
+    "errors": [
+      "Unauthorized"
+     ]
+  }
+  ```
 
 
 ### Log in a user
