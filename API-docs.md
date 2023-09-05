@@ -71,7 +71,7 @@ Logs in a current user with valid credentials and returns the current user's inf
 * Request
   * Method: POST
   * URL: /api/auth/login
-  * Body
+  * Body:
 
   ```json
   {
@@ -104,7 +104,7 @@ Logs in a current user with valid credentials and returns the current user's inf
   * Status Code: 401
   * Headers
     * Content-Type: application/json
-  * Body
+  * Body:
 
   ```json
   {
@@ -126,6 +126,7 @@ Logs out current user
   * Headers:
     * Content-Type: application/json
   * Body: None
+
   * Successful response:
 
     ```json
