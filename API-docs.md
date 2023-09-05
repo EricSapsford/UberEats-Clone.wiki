@@ -193,7 +193,7 @@ user's information.
         "email : Email address is already in use."
       ]
     }
-  ```
+    ```
 
 * Error response: User already exists with the specified username
   * Status Code: 500
@@ -202,11 +202,11 @@ user's information.
   * Body:
 
     ```json
-  {
-    "errors": [
-      "username : Username is already in use.",
-    ]
-  }
+    {
+      "errors": [
+        "username : Username is already in use.",
+      ]
+    }
     ```
 
 * Error response: Body validation errors
