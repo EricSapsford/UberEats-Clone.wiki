@@ -70,7 +70,7 @@ Logs in a current user with valid credentials and returns the current user's inf
 * Request
   * Method: POST
   * URL: /api/auth/login
-  *Body
+  * Body
 
   ```json
   {
